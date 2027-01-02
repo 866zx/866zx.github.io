@@ -1,6 +1,6 @@
 # 实用生活攻略、正宗家常菜谱与百科速查中心
 
-> 实时收录生活办事避坑指南、正宗家常菜谱做法、热门小说境界百科与高分影视榜单。（自动同步更新于 **2027-01-02**）
+> 实时收录生活办事避坑指南、正宗家常菜谱做法、热门小说境界百科与高分影视榜单。（自动同步更新于 **2027-01-03**）
 
 - 在线网页版直达：**[https://866zx.github.io/](https://866zx.github.io/)**
 - 最新收录与新站导航：**[https://866zx.github.io/latest.html](https://866zx.github.io/latest.html)**
@@ -75,10 +75,10 @@
 - [老公用力操我是什么？先厘清意思与边界](https://qqsyzy.cn/play/106206/5/16.html)
 - [被窝电影攻略：不同观影方式怎么选](https://qqsyzy.cn/play/110172/1/2.html)
 - [捷克街头搭讪是什么？逐项看懂边界](https://cusbbdx.cn/p-33066-f1-E68DB7E5858BE8A197E5A4B4E690ADE8AEAA.html)
-- [欧美日韩国中剧集类型差异与选片指南：资深编辑的避坑实操](http://zhishi.puzhixinxi.xin/p-125505-E6ACA7E7BE8EE697A5E99FA9E59BBDE4B8AD.html)
-- [美以为何再袭伊朗攻略深度解读：真实意图与操作细节](https://cormp.cn/p-183600-E7BE8EE4BBA5E4B8BAE4BD95E5868DE8A2ADE4BC8AE69C97E694BBE795A5E698AFE4BB80E4B988E6848FE6809D.html)
-- [当蜘蛛侠的能力终于配得上他的责任是什么歌：漫威电影音乐记忆的重现](https://ie7g4fj.cn/p-183599-E5BD93E89C98E89B9BE4BEA0E79A84E883BDE58A9BE7BB88E4BA8EE9858DE5BE97E4B88AE4BB96E79A84E8B4A3E4BBBBE698AFE4BB80E4B988E6AD8C.html)
-- [美伊局势后续将如何演变 避坑策略全解析](https://cormp.cn/p-183602-E7BE8EE4BC8AE5B180E58ABFE5908EE7BBADE5B086E5A682E4BD95E6BC94E58F98E981BFE59D91E7AD96E795A5.html)
-- [美以为何再袭伊朗攻略全文：真实袭击细节与防御要点深度解析](https://ie7g4fj.cn/p-183601-E7BE8EE4BBA5E4B8BAE4BD95E5868DE8A2ADE4BC8AE69C97E694BBE795A5E585A8E69687.html)
-- [东京女子图鉴演员表：从误读热度看选角趋势与新生代特质](http://zhishi.puzhixinxi.xin/p-112754-E4B89CE4BAACE5A5B3E5AD90E59BBEE989B4E6BC94E59198E8A1A8.html)
+- [机构警告今年AI算力或将过剩，到底意味着什么？](https://gyfdjz.cn/p-184271-E69CBAE69E84E8ADA6E5918AE4BB8AE5B9B4aiE7AE97E58A9BE68896E5B086E8BF87E589A9E698AFE4BB80E4B988E6848FE6809D.html)
+- [核聚变与核裂变原理科普说明：两大核反应的本质区别与现实应用](https://qqcqb.cn/p-184087-E6A0B8E8819AE58F98E4B88EE6A0B8E8A382E58F98E58E9FE79086E7A791E699AEE8AFB4E6988E.html)
+- [飞机升力产生的原理：翼型几何与流体动力学的真实博弈](https://qqcqb.cn/p-184081-E9A39EE69CBAE58D87E58A9BE4BAA7E7949FE79A84E58E9FE79086.html)
+- [《吞噬星空》实力排名一览：主角与顶级强者的等级划分与实力界限](https://qqcqb.cn/p-184080-E5909EE599ACE6989FE7A9BAE5AE9EE58A9BE68E92E5908DE4B880E8A788E8A1A8E5A4A7E585A8.html)
+- [九门演员表全部演员介绍：老剧粉的执念与新观众的误区](https://gejawmb.cn/p-177179-E4B99DE997A8E6BC94E59198E8A1A8E585A8E983A8E6BC94E59198E4BB8BE7BB8DE59BBEE78987.html)
+- [禁忌的欢愉正版观看平台与更新日历：合法渠道与最新上新速览](https://gejawmb.cn/p-181245-E7A681E5BF8CE79A84E6ACA2E68489E6ADA3E78988E8A782E79C8BE5B9B3E58FB0E4B88EE69BB4E696B0E697A5E58E86.html)
 
